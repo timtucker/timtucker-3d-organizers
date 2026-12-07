@@ -35,7 +35,7 @@ include <../lib/hexGrid.scad>
 
 /* [Part Selection / Display] */
 // Select render view
-part = "exploded"; // ["all": Assembled View, "exploded": Exploded View, "housing": Outer Housing, "collet": Floating Collet, "nut": Threaded Nut]
+part = "collet"; // ["all": Assembled View, "exploded": Exploded View, "housing": Outer Housing, "collet": Floating Collet, "nut": Threaded Nut]
 
 /* [Grid & Basic Parameters] */
 // Standard grid spacing pitch (mm)
