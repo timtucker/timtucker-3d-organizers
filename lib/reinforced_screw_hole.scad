@@ -126,10 +126,12 @@ module reinforced_screw_hole(
         }
 
         // Circular pattern of radial fin cutters
-        for (a = [0:360 / num_slots:359]) {
-          rotate([0, 0, a]) {
-            translate([0, -slot_width / 2, -hole_len]) {
-              cube([outer_r + 1, slot_width, hole_len]);
+        union() {
+          for (a = [0:360 / num_slots:359]) {
+            rotate([0, 0, a]) {
+              translate([0, -slot_width / 2, -hole_len]) {
+                cube([outer_r + 1, slot_width, hole_len]);
+              }
             }
           }
         }
