@@ -33,7 +33,7 @@ side_wall_fillet = 3; // fillet at the wall roots and rear tops
 back_smooth_n = 480; // samples along the backing transition
 back_cross_n = 800; // samples across the backing fillet
 chamfer = 1; // all bottom edges, inside and out
-base_flare = 3; // extra width on the outside at the bed, fading to 0 at the rim
+base_flare = 4; // extra width on the outside at the bed, fading to 0 at the rim
 
 /* [Bed relief] */
 // Rear V-grooves with bed-contact lands between them.
